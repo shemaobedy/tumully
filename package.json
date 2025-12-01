@@ -1,0 +1,15 @@
+{
+  "name": "shemashop",
+  "version": "1.0.0",
+  "description": "Fancy E-commerce Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2",
+    "mysql": "^2.18.1"
+  }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - ShemaShop</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/product-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="/" class="logo">ShemaShop</a>
+            <div class="nav-icons">
+                <a href="/shop" class="nav-icon"><i class="fas fa-home"></i></a>
+                <a href="/cart" class="nav-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="product-detail-container">
+        <div class="product-gallery">
+            <div class="main-image">
+                <img id="mainProductImage" src="" alt="Product Image">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1 id="productName">Product Name</h1>
+            <div class="product-rating">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-count">(125 reviews)</span>
+            </div>
+            
+            <div class="product-price">
+                <span class="current-price" id="productPrice">$199.99</span>
+                <span class="original-price">$249.99</span>
+                <span class="discount">20% off</span>
+            </div>
+
+            <div class="product-description">
+                <p id="productDescription">Product description will be loaded here...</p>
+            </div>
+
+            <div class="product-options">
+                <div class="quantity-selector">
+                    <label>Quantity:</label>
+                    <div class="quantity-controls">
+                        <button class="quantity-btn" onclick="decreaseQuantity()">-</button>
+                        <span id="quantity">1</span>
+                        <button class="quantity-btn" onclick="increaseQuantity()">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="add-to-cart-btn" onclick="addToCart()">
+                    <i class="fas fa-shopping-cart"></i> Add to Cart
+                </button>
+                <button class="buy-now-btn" onclick="buyNow()">
+                    <i class="fas fa-bolt"></i> Buy Now
+                </button>
+            </div>
+
+            <div class="product-features">
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <span>Free shipping</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>1-year warranty</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-undo"></i>
+                    <span>30-day returns</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/product-detail.js"></script>
+</body>
+</html>

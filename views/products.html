@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - ShemaShop</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="/" class="logo">ShemaShop</a>
+            <div class="search-bar">
+                <input type="text" placeholder="Search products...">
+            </div>
+            <div class="nav-icons">
+                <a href="/shop" class="nav-icon"><i class="fas fa-home"></i></a>
+                <a href="/cart" class="nav-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="products-container">
+        <div class="filters-sidebar">
+            <h3>Filters</h3>
+            <div class="filter-group">
+                <h4>Price Range</h4>
+                <input type="range" min="0" max="1000" value="1000" class="price-slider">
+                <div class="price-range">$0 - $1000</div>
+            </div>
+            <div class="filter-group">
+                <h4>Categories</h4>
+                <label><input type="checkbox" value="electronics"> Electronics</label>
+                <label><input type="checkbox" value="fashion"> Fashion</label>
+                <label><input type="checkbox" value="home"> Home & Kitchen</label>
+            </div>
+        </div>
+
+        <div class="products-listing">
+            <div class="sort-options">
+                <select id="sortSelect">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name A-Z</option>
+                </select>
+            </div>
+            <div class="products-grid" id="productsListing">
+                <!-- Products loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/products.js"></script>
+</body>
+</html>
